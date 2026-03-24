@@ -1,0 +1,86 @@
+# ========================================== #
+#          Arquivo de Idioma AdvancedHomes    #
+# ========================================== #
+# Use formato MiniMessage: <red>, <bold>, <gradient:#cor1:#cor2>
+# Placeholders: [home], [delay], [cooldown], [cost], [limit]
+
+prefix: "<dark_gray>[<gradient:#55FFFF:#5555FF><bold>AdvancedHomes</bold></gradient>]<reset> "
+
+# Geral
+no-permission: "<red>Você não tem permissão para executar este comando."
+only-players: "<red>Apenas jogadores podem usar esse comando."
+reloaded: "<green>Configurações do plugin recarregadas!"
+
+# Gerenciamento de Homes
+home-not-found: "<red>A home '<yellow>[home]</yellow>' não foi encontrada."
+home-set: "<green>Home '<yellow>[home]</yellow>' definida com sucesso no seu local atual!"
+home-deleted: "<red>A home '<yellow>[home]</yellow>' foi excluída."
+home-already-exists: "<red>Uma home com esse nome já existe!"
+home-limit-reached: "<red>Você atingiu seu limite de <yellow>[limit]</yellow> homes."
+world-blacklisted: "<red>Você não pode criar ou teleportar para uma home neste mundo."
+
+# Teletransporte
+teleport-started: "<gray>Teleportando para '<yellow>[home]</yellow>' em <aqua>[delay]</aqua> segundos. Não se mova!"
+teleport-success: "<green>Teleportado para '<yellow>[home]</yellow>'!"
+teleport-cancelled: "<red>Teleporte cancelado porque você se moveu ou sofreu dano."
+teleport-cooldown: "<red>Você deve esperar <yellow>[cooldown]</yellow> segundos antes de teleportar novamente."
+teleport-economy: "<red>Você gastou <yellow>[cost]</yellow> por este teleporte."
+not-enough-money: "<red>Você precisa de <yellow>[cost]</yellow> para teleportar para esta home."
+
+# GUI Geral
+gui-home-lore:
+  - "<gray>Local: <white>[world], [x], [y], [z]"
+  - ""
+  - "<green>Clique-Esquerdo para teleportar"
+  - "<red>Shift + Clique-Esquerdo para excluir"
+gui-back: "<red>Voltar"
+gui-next: "<aqua>Próxima Página"
+gui-previous: "<aqua>Página Anterior"
+
+# Rótulos Admin GUI
+admin-gui-title: "<gradient:#FF5555:#5555FF><bold>Advanced Homes Admin</bold></gradient>"
+admin-reload-name: "<aqua>Recarregar Plugin"
+admin-reload-lore:
+  - "<gray>Clique para recarregar arquivos"
+  - "<red>Atenção: Reseta teleportes"
+admin-delay-name: "<yellow>Tempo de Teleporte"
+admin-delay-lore:
+  - "<gray>Atual: <white>[delay]s"
+  - "<gray>Clique para ciclar opções"
+admin-econ-name: "<gold>Integração Econômica"
+admin-econ-lore:
+  - "<gray>Status: <white>[status]"
+  - "<gray>Clique para alternar"
+admin-cost-name: "<yellow>Custo de Teleporte"
+admin-cost-lore:
+  - "<gray>Atual: <white>[cost]"
+  - "<gray>Clique para <bold>PERSONALIZAR</bold> via chat"
+admin-manage-name: "<green>Gerenciar Homes de Jogadores"
+admin-manage-lore:
+  - "<gray>Gerenciar homes de todos players"
+admin-cache-name: "<red>Limpar Cache de Homes"
+admin-cache-lore:
+  - "<gray>Forçar recarregamento do disco"
+admin-cooldown-name: "<aqua>Cooldown Global"
+admin-cooldown-lore:
+  - "<gray>Padrão: <white>[cooldown]s"
+  - "<gray>Clique para <bold>PERSONALIZAR</bold> via chat"
+admin-lang-name: "<light_purple>Idioma do Plugin"
+admin-lang-lore:
+  - "<gray>Atual: <white>[lang]"
+  - "<gray>Clique para mudar EN/BR"
+admin-close-name: "<red>Fechar Menu"
+
+# Player Browser GUI
+player-browser-title: "<green>Jogadores Online (Pág [page])"
+player-browser-lore:
+  - "<gray>Clique para ver as homes"
+
+# Homes GUI (Admin View)
+homes-gui-admin-title: "<green>Homes de [player]"
+homes-gui-back-admin: "<red>Voltar para A.H. Admin"
+homes-gui-edit-cooldown-name: "<aqua>Editar Cooldown do Player"
+homes-gui-edit-cooldown-lore:
+  - "<gray>Atual: <white>[cooldown]s"
+  - "<gray>Clique para <bold>PERSONALIZAR</bold> via chat"
+  - "<gray>(-1 para usar padrão global)"

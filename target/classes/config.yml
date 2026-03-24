@@ -1,0 +1,52 @@
+# ========================================== #
+#          AdvancedHomes Configuration       #
+# ========================================== #
+
+# Default language (en, br)
+language: en
+
+# Home limits per permission group (requires advancedhomes.limit.[key])
+# 'default' is the fallback. Use -1 for unlimited.
+home-limits:
+  default: 3
+  vip: 10
+  admin: -1
+
+# Teleportation settings (time in seconds)
+teleport:
+  delay: 3
+  cooldown: 120
+  # Cancel teleport if player performs these actions during delay
+  cancel-on:
+    move: true
+    damage: true
+    interact: true
+
+# Economy settings (requires Vault and an economy plugin)
+economy:
+  enabled: true
+  cost: 500.0
+
+# Visual and Sound effects during teleport
+effects:
+  particles:
+    enabled: true
+    type: PORTAL # List can be found at: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+    count: 20
+  sound:
+    enabled: true
+    type: ENTITY_ENDERMAN_TELEPORT
+    volume: 1.0
+    pitch: 1.0
+
+# List of worlds where home creation/teleportation is disabled
+blacklisted-worlds:
+  - "world_example_blacklisted"
+
+# GUI Settings
+gui:
+  title: "<gradient:#FF5555:#FFAA00><bold>My Saved Homes</bold></gradient>"
+  rows: 3
+  home-icon: PAPER
+  delete-icon: BARRIER
+  teleport-icon: ENDER_PEARL
